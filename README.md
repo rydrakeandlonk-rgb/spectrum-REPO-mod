@@ -2,7 +2,7 @@
 
 Spectrum's R.E.P.O. integration mod.
 
-**Current mod version: 0.10.0.** The integration supports host-authoritative multiplayer spawning, targeted Twitch redemptions, validated game asset catalogues and native player callouts. The catalogue discovers eligible content exposed through the game's loaded asset registries, validates every candidate, and retains the existing vanilla spawn executors and Control Center category IDs.
+**Current mod version: 0.11.0.** The integration supports host-authoritative multiplayer spawning, targeted Twitch redemptions, validated game asset catalogues and native player callouts. The catalogue discovers eligible content exposed through the game's loaded asset registries, validates every candidate, and retains the existing vanilla spawn executors and Control Center category IDs.
 
 ## Development documentation
 
