@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.0
+- Add compatibility release for Spectrum's weighted per-channel redemption target routing.
+- Preserve the existing Photon actor targeting and host-authoritative spawn execution.
+- Keep charity fundraiser targeting unchanged.
+
+
 ## 0.10.0
 - Add rate-limited host-observed Photon player and PlayerAvatar owner snapshots for dashboard reconciliation.
 - Preserve individual participant eligibility and expose identity-resolution failures without blocking other lobby members.
